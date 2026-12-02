@@ -37,6 +37,7 @@ I enjoy exploring how applications work, solving programming problems, and turni
 - Git & GitHub
 - Visual Studio Code
 - Streamlit
+- Render
 - Firebase
 
 *My experience with these technologies varies as I continue learning and practising.*
@@ -44,6 +45,14 @@ I enjoy exploring how applications work, solving programming problems, and turni
 ---
 
 ## 💡 Featured Projects
+
+### 🎮 QuizQuest – Online Quiz Portal
+An interactive web-based quiz application developed using Python, HTML, CSS and JavaScript.
+
+- Interactive quiz interface
+- Browser-based quiz experience
+- Best-score tracking using browser local storage
+- Deployed on Render
 
 ### 🎮 Quiz Game
 An interactive quiz application developed using Python and Streamlit.
